@@ -1,0 +1,36 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+.coverage
+htmlcov/
+
+# Node / Next.js / Playwright
+node_modules/
+.next/
+out/
+playwright-report/
+test-results/
+
+# C++ / CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.exe
+*.obj
+*.o
+*.a
+*.dll
+*.wal
+*.wal.tmp
+
+# Env & OS
+.env
+.DS_Store
+Thumbs.db
